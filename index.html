@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فريق الصحاب - غسيل وتنظيف التكييفات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: #f0f7fb;
+            color: #1a2a3a;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background: linear-gradient(145deg, #0b2a3e, #1b4a6b);
+            color: white;
+            padding: 50px 20px;
+            border-radius: 40px;
+            text-align: center;
+            margin-bottom: 40px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 span {
+            color: #ffd966;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin: 15px 0;
+            opacity: 0.9;
+        }
+
+        .price-tag {
+            background: #ffd966;
+            color: #0b2a3e;
+            display: inline-block;
+            padding: 10px 40px;
+            border-radius: 60px;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 15px 0;
+            box-shadow: 0 8px 0 #b38f3a;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            text-align: center;
+            margin: 50px 0 30px;
+            color: #0b2a3e;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #ffd966;
+            margin: 10px auto 0;
+            border-radius: 10px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 30px;
+            padding: 30px 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: 0.3s ease;
+            border: 1px solid #e6f0f5;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-card .avatar {
+            font-size: 4.5rem;
+            background: #d6eaf8;
+            width: 110px;
+            height: 110px;
+            line-height: 110px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            color: #1b4a6b;
+        }
+
+        .team-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .team-card small {
+            color: #2d7a9b;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.2s;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 0 #1a9c4b;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1fa854;
+            transform: scale(1.02);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            border-bottom: 5px solid #1b4a6b;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            border-bottom-color: #ffd966;
+            transform: scale(1.02);
+        }
+
+        .service-card .icon {
+            font-size: 3.5rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .service-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .service-card p {
+            opacity: 0.7;
+            font-size: 1rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .gallery-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+            border: 3px solid #e6f0f5;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            border-color: #ffd966;
+        }
+
+        .gallery-card .image-wrapper {
+            height: 250px;
+            background: #d6eaf8;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-card .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-card .image-wrapper .placeholder {
+            font-size: 5rem;
+            color: #1b4a6b;
+        }
+
+        .gallery-card .label {
+            padding: 15px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            background: white;
+        }
+
+        .gallery-card .label .badge {
+            display: inline-block;
+            padding: 3px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .badge.before-badge {
+            background: #f5b7b1;
+            color: #922b21;
+        }
+
+        .badge.after-badge {
+            background: #a9dfbf;
+            color: #1a7a42;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            background: white;
+            padding: 30px;
+            border-radius: 40px;
+            margin: 40px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        .feature-item {
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .feature-item span {
+            display: block;
+            font-size: 2.8rem;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #5b7d91;
+            border-top: 2px dashed #cde0e9;
+        }
+
+        /* ===== زر الدخول للوحة التحكم ===== */
+        .admin-login-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(11, 42, 62, 0.7);
+            color: rgba(255, 255, 255, 0.5);
+            border: none;
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            cursor: pointer;
+            transition: 0.3s;
+            z-index: 999;
+            backdrop-filter: blur(5px);
+        }
+
+        .admin-login-btn:hover {
+            background: rgba(11, 42, 62, 0.9);
+            color: white;
+        }
+
+        /* ===== نافذة تسجيل الدخول ===== */
+        .login-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        .login-overlay.active {
+            display: flex;
+        }
+
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            max-width: 400px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-box h2 {
+            color: #0b2a3e;
+            margin-bottom: 10px;
+        }
+
+        .login-box p {
+            color: #5b7d91;
+            margin-bottom: 25px;
+        }
+
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e6f0f5;
+            border-radius: 15px;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            text-align: center;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .login-box input[type="password"]:focus {
+            border-color: #ffd966;
+            outline: none;
+        }
+
+        .login-box .btn-login {
+            background: #0b2a3e;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .login-box .btn-login:hover {
+            background: #ffd966;
+            color: #0b2a3e;
+        }
+
+        .login-box .btn-close {
+            background: transparent;
+            border: none;
+            color: #e74c3c;
+            font-size: 1.5rem;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .login-error {
+            color: #e74c3c;
+            font-size: 0.9rem;
+            margin-top: -10px;
+            margin-bottom: 15px;
+            display: none;
+        }
+
+        /* ===== لوحة التحكم ===== */
+        .admin-panel {
+            display: none;
+            margin: 40px 0;
+            background: white;
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ffd966;
+        }
+
+        .admin-panel.active {
+            display: block;
+        }
+
+        .admin-panel h3 {
+            color: #0b2a3e;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .admin-panel .form-group {
+            margin-bottom: 20px;
+        }
+
+        .admin-panel label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #0b2a3e;
+        }
+
+        .admin-panel input[type="file"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e6f0f5;
+            border-radius: 15px;
+            font-size: 1rem;
+            background: #f9f9f9;
+        }
+
+        .admin-panel input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e6f0f5;
+            border-radius: 15px;
+            font-size: 1rem;
+        }
+
+        .admin-panel select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e6f0f5;
+            border-radius: 15px;
+            font-size: 1rem;
+            background: white;
+        }
+
+        .admin-panel .btn-upload {
+            background: #ffd966;
+            color: #0b2a3e;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .admin-panel .btn-upload:hover {
+            transform: scale(1.02);
+            background: #f5c542;
+        }
+
+        .admin-panel .gallery-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .admin-panel .gallery-preview .item {
+            background: #f9f9f9;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            padding: 10px;
+            border: 2px solid #e6f0f5;
+        }
+
+        .admin-panel .gallery-preview img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .admin-panel .gallery-preview .item .del-btn {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 6px 15px;
+            border-radius: 30px;
+            margin-top: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
+
+        .admin-panel .gallery-preview .item .del-btn:hover {
+            background: #c0392b;
+        }
+
+        .admin-panel .message {
+            background: #27ae60;
+            color: white;
+            padding: 12px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 15px 0;
+            display: none;
+        }
+
+        .admin-panel .message.error {
+            background: #e74c3c;
+        }
+
+        .admin-panel .btn-logout {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 1rem;
+        }
+
+        .admin-panel .btn-logout:hover {
+            background: #c0392b;
+        }
+
+        .admin-panel .admin-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ===== زر مسح البيانات ===== */
+        .btn-clear {
+            background: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 1rem;
+        }
+
+        .btn-clear:hover {
+            background: #d35400;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .price-tag {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- ===== الهيدر ===== -->
+        <div class="hero">
+            <h1>❄️ فريق <span>الصحاب</span> لتكييفات</h1>
+            <p>غسيل وتعقيم باحترافية – أنت وصحابك في أمان</p>
+            <div class="price-tag">💰 200 ج.م</div>
+            <p style="font-size: 1.2rem;">لأي تكييف – شامل الفوم والمعقم</p>
+        </div>
+
+        <!-- ===== فريق العمل ===== -->
+        <h2 class="section-title">⭐ النجمة الثلاثية</h2>
+        <div class="team-grid">
+
+            <div class="team-card">
+                <div class="avatar">🧑‍🔧</div>
+                <h3>أحمد أمين</h3>
+                <small>خبير التنظيف الداخلي</small>
+                <a href="https://wa.me/201024280058" target="_blank" class="btn-whatsapp">💬 واتساب</a>
+            </div>
+
+            <div class="team-card">
+                <div class="avatar">🧑‍🏭</div>
+                <h3>محمد الروبي</h3>
+                <small>متخصص الفوم والتعقيم</small>
+                <a href="https://wa.me/201091860864" target="_blank" class="btn-whatsapp">💬 واتساب</a>
+            </div>
+
+            <div class="team-card">
+                <div class="avatar">👨‍💼</div>
+                <h3>محمد الألفي</h3>
+                <small>مدير الفريق والتنسيق</small>
+                <a href="https://wa.me/201099879758" target="_blank" class="btn-whatsapp">💬 واتساب</a>
+            </div>
+        </div>
+
+        <!-- ===== الخدمات ===== -->
+        <h2 class="section-title">🧰 خدماتنا</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="icon">🧼</span>
+                <h4>غسيل بالفوم</h4>
+                <p>فوم مخصص لإزالة الأتربة والدهون من الداخل</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">🧴</span>
+                <h4>تعقيم وتطهير</h4>
+                <p>معقمات آمنة تقتل الجراثيم والبكتيريا</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">💨</span>
+                <h4>غسيل ضغط عالي</h4>
+                <p>إزالة الأوساخ العنيدة من المروحة والملف</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">🔍</span>
+                <h4>فحص مجاني</h4>
+                <p>اكتشاف أي أعطال قبل الغسيل مجاناً</p>
+            </div>
+        </div>
+
+        <!-- ===== المعرض ===== -->
+        <h2 class="section-title">📸 معرض الصور</h2>
+        <p style="text-align: center; opacity: 0.7; font-size: 1.2rem;">
+            📸 صور قبل وبعد التنظيف – شوف الفرق بنفسك
+        </p>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- الصور هتتجاب من localStorage -->
+        </div>
+
+        <!-- ===== لوحة التحكم ===== -->
+        <div class="admin-panel" id="adminPanel">
+            <h3>🛠️ لوحة التحكم</h3>
+
+            <div id="adminMessage" class="message"></div>
+
+            <div class="form-group">
+                <label>📸 اختر صورة جديدة (يفضل ضغطها عشان توفر مساحة)</label>
+                <input type="file" id="imageFile" accept="image/*">
+            </div>
+            <div class="form-group">
+                <label>🏷️ عنوان الصورة</label>
+                <input type="text" id="imageTitle" placeholder="مثلاً: تكييف قبل التنظيف">
+            </div>
+            <div class="form-group">
+                <label>🏷️ نوع الصورة</label>
+                <select id="badgeType">
+                    <option value="before-badge">⚠️ قبل التنظيف</option>
+                    <option value="after-badge">✅ بعد التنظيف</option>
+                </select>
+            </div>
+            <button class="btn-upload" onclick="uploadImage()">➕ رفع الصورة</button>
+
+            <h4 style="margin-top: 30px; text-align: center;">📸 الصور الحالية</h4>
+            <div class="gallery-preview" id="galleryPreview">
+                <!-- هتتجاب من localStorage -->
+            </div>
+
+            <div class="admin-actions">
+                <button class="btn-clear" onclick="clearAllData()">🗑️ مسح كل الصور</button>
+                <button class="btn-logout" onclick="logout()">🚪 الخروج من لوحة التحكم</button>
+            </div>
+        </div>
+
+        <!-- ===== المميزات ===== -->
+        <div class="features">
+            <div class="feature-item"><span>🧼</span> فوم معقم</div>
+            <div class="feature-item"><span>💨</span> غسيل ضغط</div>
+            <div class="feature-item"><span>🕒</span> خدمة سريعة</div>
+            <div class="feature-item"><span>🤝</span> ضمان رضا</div>
+        </div>
+
+        <div class="footer">
+            © 2026 فريق الصحاب – كل الحقوق محفوظة • شغل نظيف وأسعار ثابتة
+        </div>
+
+    </div>
+
+    <!-- ===== زر الدخول للوحة التحكم ===== -->
+    <button class="admin-login-btn" onclick="showLogin()">🔑</button>
+
+    <!-- ===== نافذة تسجيل الدخول ===== -->
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-box">
+            <h2>🔐 دخول المشرف</h2>
+            <p>أدخل كلمة المرور للوصول إلى لوحة التحكم</p>
+            <input type="password" id="passwordInput" placeholder="••••••••" onkeydown="if(event.key==='Enter') login()">
+            <div class="login-error" id="loginError">❌ كلمة المرور غير صحيحة</div>
+            <button class="btn-login" onclick="login()">🚪 دخول</button>
+            <br>
+            <button class="btn-close" onclick="hideLogin()">✕</button>
+        </div>
+    </div>
+
+    <script>
+        // ===== كلمة المرور =====
+        const ADMIN_PASSWORD = '222333';
+
+        // ===== البيانات الافتراضية =====
+        const defaultImages = [{
+            id: 1,
+            src: '',
+            title: '📸 أضف صورتك الأولى',
+            badge: '⚠️ انتظر التحميل',
+            badgeClass: 'before-badge',
+            isPlaceholder: true,
+            placeholderEmoji: '📸'
+        }, {
+            id: 2,
+            src: '',
+            title: '📸 أضف صورتك الثانية',
+            badge: '✅ انتظر التحميل',
+            badgeClass: 'after-badge',
+            isPlaceholder: true,
+            placeholderEmoji: '📸'
+        }, {
+            id: 3,
+            src: '',
+            title: '📸 أضف صورتك الثالثة',
+            badge: '⚠️ انتظر التحميل',
+            badgeClass: 'before-badge',
+            isPlaceholder: true,
+            placeholderEmoji: '📸'
+        }, {
+            id: 4,
+            src: '',
+            title: '📸 أضف صورتك الرابعة',
+            badge: '✅ انتظر التحميل',
+            badgeClass: 'after-badge',
+            isPlaceholder: true,
+            placeholderEmoji: '📸'
+        }];
+
+        // ===== تحميل الصور من localStorage مع التحقق من الحجم =====
+        function loadImages() {
+            try {
+                const saved = localStorage.getItem('galleryImages');
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        return parsed;
+                    }
+                }
+            } catch (e) {
+                console.log('خطأ في تحميل الصور، سيتم إعادة تعيين البيانات');
+                localStorage.removeItem('galleryImages');
+            }
+            return defaultImages;
+        }
+
+        // ===== حفظ الصور في localStorage مع التحقق من المساحة =====
+        function saveImages(images) {
+            try {
+                // تحديد عدد الصور الأقصى (4 صور)
+                if (images.length > 10) {
+                    images = images.slice(0, 10);
+                }
+                localStorage.setItem('galleryImages', JSON.stringify(images));
+                return true;
+            } catch (e) {
+                if (e.name === 'QuotaExceededError' || e.code === 22) {
+                    showAdminMessage('❌ المساحة اكتملت! احذف بعض الصور القديمة أولاً', true);
+                    return false;
+                }
+                showAdminMessage('❌ حدث خطأ في حفظ الصور: ' + e.message, true);
+                return false;
+            }
+        }
+
+        // ===== ضغط الصورة قبل رفعها =====
+        function compressImage(file, maxWidth = 800, maxHeight = 600, quality = 0.7) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = new Image();
+                    img.onload = function() {
+                        let width = img.width;
+                        let height = img.height;
+
+                        if (width > maxWidth) {
+                            height = (height * maxWidth) / width;
+                            width = maxWidth;
+                        }
+                        if (height > maxHeight) {
+                            width = (width * maxHeight) / height;
+                            height = maxHeight;
+                        }
+
+                        const canvas = document.createElement('canvas');
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, width, height);
+
+                        const dataUrl = canvas.toDataURL('image/jpeg', quality);
+                        resolve(dataUrl);
+                    };
+                    img.onerror = reject;
+                    img.src = e.target.result;
+                };
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // ===== عرض المعرض للعملاء =====
+        function renderGallery() {
+            const images = loadImages();
+            const grid = document.getElementById('galleryGrid');
+            grid.innerHTML = '';
+
+            if (images.length === 0 || images.every(img => !img.src || img.src.trim() === '')) {
+                grid.innerHTML = `
+                        <div style="text-align: center; grid-column: 1/-1; padding: 50px; color: #5b7d91;">
+                            📭 لا توجد صور – أضف صورك من لوحة التحكم
+                        </div>
+                    `;
+                return;
+            }
+
+            images.forEach(img => {
+                const card = document.createElement('div');
+                card.className = 'gallery-card';
+
+                const wrapper = document.createElement('div');
+                wrapper.className = 'image-wrapper';
+
+                if (img.src && img.src.trim() !== '') {
+                    const imgElement = document.createElement('img');
+                    imgElement.src = img.src;
+                    imgElement.alt = img.title;
+                    wrapper.appendChild(imgElement);
+                } else {
+                    const placeholder = document.createElement('span');
+                    placeholder.className = 'placeholder';
+                    placeholder.textContent = img.placeholderEmoji || '🖼️';
+                    wrapper.appendChild(placeholder);
+                }
+
+                const label = document.createElement('div');
+                label.className = 'label';
+                label.innerHTML = `
+                        ${img.title}
+                        <span class="badge ${img.badgeClass}">${img.badge}</span>
+                    `;
+
+                card.appendChild(wrapper);
+                card.appendChild(label);
+                grid.appendChild(card);
+            });
+        }
+
+        // ===== عرض المعرض في لوحة التحكم =====
+        function renderAdminGallery() {
+            const images = loadImages();
+            const container = document.getElementById('galleryPreview');
+            container.innerHTML = '';
+
+            if (images.length === 0) {
+                container.innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: #5b7d91;">📭 لا توجد صور</p>';
+                return;
+            }
+
+            images.forEach((img, index) => {
+                const div = document.createElement('div');
+                div.className = 'item';
+                const imgSrc = img.src && img.src.trim() !== '' ? img.src :
+                    'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"%3E%3Crect width="100" height="100" fill="%23d6eaf8"/%3E%3Ctext x="50" y="55" font-size="40" text-anchor="middle" fill="%231b4a6b"%3E🖼️%3C/text%3E%3C/svg%3E';
+                div.innerHTML = `
+                        <img src="${imgSrc}" alt="${img.title}">
+                        <p style="font-weight: 700; margin: 5px 0; font-size: 0.8rem;">${img.title}</p>
+                        <button class="del-btn" onclick="deleteImage(${index})">🗑️ حذف</button>
+                    `;
+                container.appendChild(div);
+            });
+        }
+
+        // ===== رفع الصورة مع ضغطها =====
+        async function uploadImage() {
+            const fileInput = document.getElementById('imageFile');
+            const titleInput = document.getElementById('imageTitle');
+            const badgeSelect = document.getElementById('badgeType');
+
+            const file = fileInput.files[0];
+            if (!file) {
+                showAdminMessage('❌ اختر صورة أولاً', true);
+                return;
+            }
+
+            // التحقق من حجم الصورة
+            if (file.size > 2 * 1024 * 1024) {
+                showAdminMessage('⚠️ الصورة كبيرة جداً (أكبر من 2 ميجا). جاري ضغطها...', false);
+            }
+
+            try {
+                // ضغط الصورة
+                const compressedDataUrl = await compressImage(file, 800, 600, 0.7);
+
+                const images = loadImages();
+                const badgeClass = badgeSelect.value;
+                const badgeText = badgeClass === 'before-badge' ? '⚠️ قبل التنظيف' : '✅ بعد التنظيف';
+
+                // إزالة الصور الفارغة (placeholders)
+                const filteredImages = images.filter(img => img.src && img.src.trim() !== '');
+
+                // إضافة الصورة الجديدة في البداية
+                filteredImages.unshift({
+                    id: Date.now(),
+                    src: compressedDataUrl,
+                    title: titleInput.value || 'صورة بدون عنوان',
+                    badge: badgeText,
+                    badgeClass: badgeClass,
+                    isPlaceholder: false
+                });
+
+                // الحد الأقصى 10 صور
+                if (filteredImages.length > 10) {
+                    filteredImages.pop();
+                }
+
+                const saved = saveImages(filteredImages);
+                if (saved) {
+                    renderGallery();
+                    renderAdminGallery();
+                    showAdminMessage('✅ تم رفع الصورة بنجاح!');
+                    document.getElementById('imageFile').value = '';
+                    document.getElementById('imageTitle').value = '';
+                }
+            } catch (error) {
+                showAdminMessage('❌ حدث خطأ في رفع الصورة: ' + error.message, true);
+            }
+        }
+
+        // ===== حذف الصورة =====
+        function deleteImage(index) {
+            if (!confirm('متأكد تمسح الصورة؟')) return;
+            const images = loadImages();
+            images.splice(index, 1);
+            saveImages(images);
+            renderGallery();
+            renderAdminGallery();
+            showAdminMessage('🗑️ تم حذف الصورة');
+        }
+
+        // ===== مسح كل الصور =====
+        function clearAllData() {
+            if (!confirm('⚠️ متأكد تمسح كل الصور؟ مش هترجع تاني!')) return;
+            localStorage.removeItem('galleryImages');
+            renderGallery();
+            renderAdminGallery();
+            showAdminMessage('🗑️ تم مسح كل الصور');
+        }
+
+        // ===== رسائل لوحة التحكم =====
+        function showAdminMessage(text, isError = false) {
+            const msg = document.getElementById('adminMessage');
+            msg.textContent = text;
+            msg.className = 'message' + (isError ? ' error' : '');
+            msg.style.display = 'block';
+            setTimeout(() => msg.style.display = 'none', 5000);
+        }
+
+        // ===== تسجيل الدخول =====
+        function showLogin() {
+            document.getElementById('loginOverlay').classList.add('active');
+            document.getElementById('passwordInput').value = '';
+            document.getElementById('loginError').style.display = 'none';
+            document.getElementById('passwordInput').focus();
+        }
+
+        function hideLogin() {
+            document.getElementById('loginOverlay').classList.remove('active');
+        }
+
+        function login() {
+            const password = document.getElementById('passwordInput').value;
+            if (password === ADMIN_PASSWORD) {
+                hideLogin();
+                document.getElementById('adminPanel').classList.add('active');
+                renderAdminGallery();
+                document.querySelector('.admin-login-btn').style.display = 'none';
+            } else {
+                document.getElementById('loginError').style.display = 'block';
+                document.getElementById('passwordInput').value = '';
+                document.getElementById('passwordInput').focus();
+            }
+        }
+
+        function logout() {
+            document.getElementById('adminPanel').classList.remove('active');
+            document.querySelector('.admin-login-btn').style.display = 'block';
+            document.getElementById('adminMessage').style.display = 'none';
+        }
+
+        // ===== تشغيل =====
+        // التحقق إذا كان localStorage فاضي أو محتاج تحديث
+        if (!localStorage.getItem('galleryImages')) {
+            saveImages(defaultImages);
+        }
+
+        renderGallery();
+    </script>
+</body>
+</html>
